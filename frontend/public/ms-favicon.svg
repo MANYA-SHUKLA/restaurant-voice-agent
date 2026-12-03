@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="MS">
+  <defs>
+    <linearGradient id="ms" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0067C5" />
+      <stop offset="100%" stop-color="#00A4EF" />
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="6" fill="url(#ms)" />
+  <text
+    x="16"
+    y="22"
+    text-anchor="middle"
+    font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+    font-size="15"
+    font-weight="700"
+    letter-spacing="-0.04em"
+    fill="#ffffff"
+  >MS</text>
+</svg>
